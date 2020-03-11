@@ -1,5 +1,3 @@
-# (MasterChef for Developers)
-
 For me the appeal of MasterChef is not the mouth watering meals, instead the appeal lies in watching skilful people execute under extreme pressure - sometimes reaching too far and failing gloriously.  
 
 What would an episode of MasterProgrammer look like ? At best a lot of typing, at worst cut and paste plagiarism, neither all that fun to watch ? Programming like Chess is not a thrill a second spectator sport, but neither is cooking when you think about it - lots of repetitive peeling and chopping and waiting around for things to boil or rise.  The thing is cooking can be transformed into something compelling to watch with the right editing.  Can we do the same for programming ?
