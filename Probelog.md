@@ -1,5 +1,4 @@
-# Probelog
-## (MasterChef for Developers)
+# (MasterChef for Developers)
 
 For me the appeal of MasterChef is not the mouth watering meals, instead the appeal lies in watching skilful people execute under extreme pressure - sometimes reaching too far and failing gloriously.  
 
